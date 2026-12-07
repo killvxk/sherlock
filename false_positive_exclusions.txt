@@ -1,13 +1,11 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
+BabyRu
 Chatujme.cz
 Codolio
-DEV Community
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -15,8 +13,8 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -33,11 +31,11 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
