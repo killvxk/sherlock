@@ -3,7 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -13,6 +13,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 Minecraft
 ObservableHQ
@@ -40,5 +41,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
